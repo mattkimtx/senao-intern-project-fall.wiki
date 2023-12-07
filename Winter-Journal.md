@@ -11,5 +11,6 @@ Each entry will be formatted by date, work done, and a short description
 ### 12/6/23
 
 ### 12/7/23
+- Today, I began working on my deploy.yml code, and I had a lot of issues connecting to the EC2 server using SSH. I tried a ton of different methods that I found online because I wanted to use my code rather than a pre-existing workflow. I finally consulted with ChatGPT and created code that could access the EC2 server, zip all of the GitHub files, and copy them to the EC2. I had a lot of trouble trying to unzip the files once they are copied to the EC2, so I plan to work on that tomorrow.
 
 ### 12/8/23

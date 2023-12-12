@@ -26,4 +26,4 @@ Each entry will be formatted by date, work done, and a short description
 ### 12/8/23
 
 ### 12/11/23
-- Today, I hope to successfully deploy my website through ssh and update my website every time I push to my 'test' branch. My main problem is still trying to unzip my files properly, so that will be my first step. If I have time, I will try to run a few test cases to see if my files were uploaded properly.
+- Today, I hope to successfully deploy my website through ssh and update my website every time I push to my 'test' branch. My main problem is still trying to unzip my files properly, so that will be my first step. If I have time, I will try to run a few test cases to see if my files were uploaded properly. EDIT: I have successfully deployed my code on GitHub!

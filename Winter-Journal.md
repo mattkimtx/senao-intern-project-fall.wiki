@@ -27,3 +27,12 @@ Each entry will be formatted by date, work done, and a short description
 
 ### 12/11/23
 - Today, I hope to successfully deploy my website through ssh and update my website every time I push to my 'test' branch. My main problem is still trying to unzip my files properly, so that will be my first step. If I have time, I will try to run a few test cases to see if my files were uploaded properly. EDIT: I have successfully deployed my code on GitHub!
+
+### 12/12/23
+- Today, we had out 2-hour weekly meeting, and we discussed VPC's and other network-related topics. I also was invited to Jira and given 3 assignments related to MongoDB. My first task for the 13th is to connect MongoDB with Django.
+
+### 12/13/23
+- Today, I finalized my deploy script to both run my Django web application on the AWS EC2 server, and I also added a second job that will check to make sure the web application is reachable. After completing this, I then began working on a Python file to connect MongoDB to Django and also created a very simple HTML file to display all of the collections in the MongoDB database.
+
+### 12/14/23
+- I have spent most of the day trying to connect to MongoDB, and it has been a struggle to figure out why I am unable to connect. I first realized something was wrong when I had a lot of trouble connecting to the database through my python shell environment within Django. I then installed Mongosh to try and connect, and I was still unable to connect to the database.

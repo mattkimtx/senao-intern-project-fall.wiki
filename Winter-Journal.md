@@ -38,7 +38,9 @@ Each entry will be formatted by date, work done, and a short description
 - I have spent most of the day trying to connect to MongoDB, and it has been a struggle to figure out why I am unable to connect. I first realized something was wrong when I had a lot of trouble connecting to the database through my python shell environment within Django. I then installed Mongosh to try and connect, and I was still unable to connect to the database. UPDATE: I was finally able to connect to the MongoDB server! I seemed to have been a network setting issue where I was not allowed to connect.
 
 ### 12/18/23
-- Today, I finished my work for connecting Django to a MongoDB Database and implementing CRUD in my webapp.
+- Today, I finished my work connecting Django to a MongoDB Database and implementing CRUD in my web app. I spent most of the day debugging my HTML code for the search bars and testing different Pymongo commands in a Python shell. Unfortunately, I was not able to complete CI/CD testing because I was unable to connect to the EC2 server I work off of.
 
 ### 12/19/23
-- Today, I fixed some bugs on my CRUD functions in my Django web app, and I began working on a new assignment which is to create HTTP APIs for Account and Password Management. There are two parts to it: the first is to create an API to create the account and a second API to verify the account and password.
+- Today, I fixed some bugs on my CRUD functions in my Django web app, and I began working on a new assignment which is to create HTTP APIs for Account and Password Management. There are two parts to it: develop an API to create an account and then develop a second API to verify the account and password.
+
+### 12/20/23

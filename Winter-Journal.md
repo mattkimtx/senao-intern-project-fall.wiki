@@ -47,3 +47,4 @@ Each entry will be formatted by date, work done, and a short description
 - Today, I fixed some bugs on my CRUD functions in my Django web app, and I began working on a new assignment which is to create HTTP APIs for Account and Password Management. There are two parts to it: develop an API to create an account and then develop a second API to verify the account and password.
 
 ### 12/20/23
+- Today, I have spent most of my time learning about how URIs are constructed, how HTTP methods work, and reading JSON files. I read a lot of Django's documentation about HTTP requests, and I am starting to feel comfortable with implementing my RESTful HTTP APIs. I have created the APIs to both create a new account and log-in, but I have not yet done testing. I plan to use Pytest or Postman to do unit testing.

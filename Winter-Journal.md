@@ -23,8 +23,6 @@ Each entry will be formatted by date, work done, and a short description
 ### 12/7/23
 - Today, I began working on my deploy.yml code, and I had a lot of issues connecting to the EC2 server using SSH. I tried a ton of different methods that I found online because I wanted to use my code rather than a pre-existing workflow. I finally consulted with ChatGPT and created code that could access the EC2 server, zip all of the GitHub files, and copy them to the EC2. I had a lot of trouble trying to unzip the files once they are copied to the EC2, so I plan to work on that tomorrow.
 
-### 12/8/23
-
 ### 12/11/23
 - Today, I hope to successfully deploy my website through ssh and update my website every time I push to my 'test' branch. My main problem is still trying to unzip my files properly, so that will be my first step. If I have time, I will try to run a few test cases to see if my files were uploaded properly. EDIT: I have successfully deployed my code on GitHub!
 

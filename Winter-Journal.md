@@ -1,6 +1,9 @@
 # Journal Info
 Hi! This is my journal which I plan to update whenever I work on projects or anything related to my internship. This winter, I am continuing to attend Chinese language classes at the National Taiwan University, but my class is now from 8:20 AM to 11:10 AM. I plan to come to work every day from at least 2:00 PM to 6:00 PM. Every Tuesday, I will participate in the two-hour planning meeting from 2:30 PM to 4:30 PM.
 
+### Winter Dec '23 - Feb '24
+- Week 1: Learning how to use GitHub Action to learn CI/CD principles and deploy my previous fall Django project to an AWS EC2 server.
+
 ## Format
 Each entry will be formatted by date, work done, and a short description
 
@@ -46,3 +49,7 @@ Each entry will be formatted by date, work done, and a short description
 
 ### 12/20/23
 - Today, I have spent most of my time learning about how URIs are constructed, how HTTP methods work, and reading JSON files. I read a lot of Django's documentation about HTTP requests, and I am starting to feel comfortable with implementing my RESTful HTTP APIs. I have created the APIs to both create a new account and log-in, but I have not yet done testing. I plan to use Pytest or Postman to do unit testing.
+
+### 12/21/23
+
+### 12/27/23

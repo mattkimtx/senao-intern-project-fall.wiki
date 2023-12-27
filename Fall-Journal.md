@@ -1,6 +1,9 @@
 # Journal Info
 Hi! This is my journal which I plan to update whenever I work on projects or anything related to my internship. Each week, I come to the office Monday, Wednesday, and Friday before 8:30 AM and leave at 11:00 AM to attend my Chinese language classes at the National Taiwan University. The rest of my work is done remotely, and the in-person office days serve as a time when I can ask questions and continue doing work. While I am at the office, I also participate in the team check-in meetings at 10:30 AM. 
 
+### Fall Sept '23 - Nov '23
+- Created a website application using Django to query network packet information from a database. For my example, I created a Google Sheets and connected the Google Sheets to Django using Google's Google Sheets API.
+
 ## Format
 Each entry will be formatted by date, work done, and a short description.
 

@@ -53,3 +53,8 @@ Each entry will be formatted by date, work done, and a short description
 ### 12/21/23
 
 ### 12/27/23
+
+### 12/28/23
+- Today, I successfully created a docker image, and I also learned how to use gitkraken instead of typing in the terminal which is what I had been doing. I did not know about squashing git commits, so learning about this made my repo appear much cleaner.
+
+### 12/29/23

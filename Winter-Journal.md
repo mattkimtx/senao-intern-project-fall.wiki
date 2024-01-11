@@ -58,3 +58,9 @@ Each entry will be formatted by date, work done, and a short description
 - Today, I successfully created a docker image, and I also learned how to use gitkraken instead of typing in the terminal which is what I had been doing. I did not know about squashing git commits, so learning about this made my repo appear much cleaner.
 
 ### 12/29/23
+
+### 1/10/23
+- I began to work on creating a UI to access the MongoDB server and query information. I am creating the website through Django as a Django Web App.
+
+### 1/11/23
+- 
